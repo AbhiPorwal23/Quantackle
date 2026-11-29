@@ -1,1 +1,1 @@
-Go through the README.md on the main branch and submit all your Week0 assignments work accordingly in this folder.
+Please go through the README.md file on the main branch and complete all the Week 0 assignments. Make sure to submit your work in the appropriate folder, following the repository structure and submission guidelines.
